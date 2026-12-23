@@ -36,7 +36,7 @@ I'm Rohan, an engineer who wanted the everyday work to be less of a chore. Each 
   </tr>
   <tr>
     <td width="90" align="center"><img src="media/roeverge.png" alt="RoeVerge's icon, drawn in dots" width="64"></td>
-    <td><strong>RoeVerge</strong><br>See the flame before you light it</td>
+    <td><strong>RoeVerge</strong><br>It learns from every solve</td>
     <td>The software lives on a workstation, the solver on a cluster, and I live on a Mac</td>
   </tr>
 </table>
