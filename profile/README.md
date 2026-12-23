@@ -7,7 +7,7 @@
 
 Three specialists give you three answers, and you still sign one thing. Triple Point holds all three at once. This page is the tech corner.
 
-I'm Rohan, an engineer who wanted the everyday work to be less of a chore. Each tool here began as something that annoyed me, and I doubt I'm the only one.
+I'm Rohan, an engineer who wanted the everyday work to be less of a chore. Each tool here began as something that annoyed me, and I doubt I'm the only one. I'm a Mac person, so they're all made for the Mac first.
 
 <table>
   <tr>
