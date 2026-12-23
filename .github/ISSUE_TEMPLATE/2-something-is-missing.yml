@@ -1,0 +1,31 @@
+name: Something is missing
+description: An idea, or an annoyance that deserves a tool
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: annoyance
+    attributes:
+      label: What annoys you?
+      description: Start with the problem. The best tools here began with one.
+      placeholder: "Every morning I lose ten minutes because..."
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you get by today?
+      description: Including the ugly way. Especially the ugly way.
+  - type: textarea
+    id: better
+    attributes:
+      label: What would be better?
+    validations:
+      required: true
+  - type: dropdown
+    id: help
+    attributes:
+      label: Would you help to build or test it?
+      options:
+        - I'd build it
+        - I'd test it
+        - I'd cheer

@@ -1,0 +1,57 @@
+name: Something broke
+description: It did something it shouldn't, or didn't do something it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry about that. A few facts make it much quicker to fix.
+        Please take out anything private first: file names, addresses, keys, names of people and companies.
+        Is it a security problem? Then please use **Security**, **Report a vulnerability** instead of this form.
+  - type: input
+    id: version
+    attributes:
+      label: Which version?
+      description: The number is on the releases page, and the tool says it when you ask.
+      placeholder: "1.4.1"
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: On what?
+      description: The computer, phone or console, and its system.
+      placeholder: "MacBook Pro M4, macOS 27.3"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Step by step, so that it breaks here too.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What did it say?
+      description: The message or the last lines of the log, if there are any. Check them for private things first.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: I took out private names, addresses and keys
+          required: true
+        - label: I looked for the same problem in the open issues
