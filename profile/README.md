@@ -21,17 +21,17 @@ I'm Rohan, an engineer who wanted the everyday work to be less of a chore. Each 
   </tr>
   <tr>
     <td width="90" align="center"><img src="media/roegrid.png" alt="RoeGrid's icon, drawn in dots" width="64"></td>
-    <td><strong>RoeGrid</strong><br>Three computers bid for the job. The fastest one wins</td>
+    <td><a href="https://github.com/triplepoint-one/roegrid-app"><strong>RoeGrid</strong></a><br>Three computers bid for the job. The fastest one wins</td>
     <td>I used to start every simulation by hand, on one machine</td>
   </tr>
   <tr>
     <td width="90" align="center"><img src="media/roecad.png" alt="RoeCAD's icon, drawn in dots" width="64"></td>
-    <td><strong>RoeCAD</strong><br>Walk around a part before it exists</td>
+    <td><a href="https://github.com/triplepoint-one/roecad-app"><strong>RoeCAD</strong></a><br>Walk around a part before it exists</td>
     <td>I got tired of opening a whole CAD program to answer one small question</td>
   </tr>
   <tr>
     <td width="90" align="center"><img src="media/roelab.png" alt="RoeLab's icon, drawn in dots" width="64"></td>
-    <td><strong>RoeLab</strong><br>Describe it, and watch it wire itself</td>
+    <td><a href="https://github.com/triplepoint-one/roelab-app"><strong>RoeLab</strong></a><br>Describe it, and watch it wire itself</td>
     <td>I know what a control loop should do long before the last block is dragged into place</td>
   </tr>
   <tr>
@@ -41,6 +41,6 @@ I'm Rohan, an engineer who wanted the everyday work to be less of a chore. Each 
   </tr>
 </table>
 
-They're moving in one at a time. When a name turns into a link, that one is ready, so help yourself.
+They're moving in one at a time. When a name turns into a link, there's a demonstration behind it. Nothing to download yet.
 
 The rest of Triple Point lives at [triplepoint.one](https://triplepoint.one).
