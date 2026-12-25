@@ -43,4 +43,4 @@ I'm Rohan, an engineer who wanted the everyday work to be less of a chore. Each 
 
 They're moving in one at a time. When a name turns into a link, there's a demonstration behind it. Nothing to download yet.
 
-The rest of Triple Point lives at [triplepoint.one](https://triplepoint.one).
+The rest of Triple Point lives at [triplepoint.one](https://triplepoint.one) and on [LinkedIn](https://www.linkedin.com/company/triplepoint-one/).
